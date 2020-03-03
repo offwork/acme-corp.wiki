@@ -5,7 +5,7 @@ Modülerleştirme ve mikro hizmetler, özellikle web geliştirme dünyasında me
 Monorepos, modüler yazılım geliştirme pratiklerine uyumsuz olmamasına rağmen — tek bir depoda kod yönetmenin tam aksine — mikro servis tabanlı altyapılar gibi modüler yazılım projelerinin gelişim sürecini muazzam bir şekilde basitleştirebilir.
 
 ***
-* Monorepos Nedir?
+* [Monorepos Nedir?](https://github.com/offwork/acme-corp/wiki/Monorepo-Nedir%3F)
 * Project Monorepos
 * Microservices ve Monorepos
 * Neden Monorepos değil?
