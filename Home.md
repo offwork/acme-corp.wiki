@@ -7,7 +7,7 @@ Monorepos, modüler yazılım geliştirme pratiklerine uyumsuz olmamasına rağm
 ***
 * [Monorepos Nedir?](https://github.com/offwork/acme-corp/wiki/Monorepo-Nedir%3F)
 * [Project Monorepos](https://github.com/offwork/acme-corp/wiki/Project-Monorepos)
-* Microservices ve Monorepos
+* [Microservices ve Monorepos](https://github.com/offwork/acme-corp/wiki/Microservices-ve-Monorepos)
 * Neden Monorepos değil?
 * Neden Monorepos?
 * Hedefler
